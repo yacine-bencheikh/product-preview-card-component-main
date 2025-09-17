@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product preview card component</title>
+  <!-- Google Fonts: Fraunces -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .main-container {
+      background-color: white;
+      padding-bottom: 1rem;
+      border-radius: 0.5rem;
+      
+    }
+
+    img {
+      max-inline-size: 100%;
+      block-size: auto;
+      border-radius: 0.5rem 0.5rem 0rem 0rem;
+    }
+
+    .typo-container {
+      margin: 1rem;
+    }
+
+    button {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      border: none;
+      /* outline: none; */
+      background-color: hsl(158, 36%, 37%);
+      color: white;
+    }
+
+    button:hover {
+      background-color: hsl(158, 42%, 18%)
+    }
+
+    body {
+      background-color: hsl(30, 38%, 92%);
+      margin: 1rem;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    p {
+      font-family: 'Fraunces', sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      color: hsl(228, 12%, 48%);
+    }
+
+    h4 {
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: hsl(228, 12%, 48%);
+      font-size: 12px;
+      font-family:
+        'Fraunces', sans-serif;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .title {
+      font-family: Montserrat;
+      font-weight: 700;
+    }
+
+    .price {
+      color: hsl(158, 36%, 37%);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    span {
+      font-family: 'Fraunces', sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      color: hsl(228, 12%, 48%);
+      text-decoration: line-through;
+    }
+    @media (min-width: 600px) {
+      .main-container {
+      display: flex;
+      flex-direction: row;
+      padding-bottom: 0rem;
+      max-width: 600px;
+
+      }
+      img{
+        max-width: 300px;
+      }
+      .typo-container{
+        /* display: flex;
+        flex-direction: column;
+        gap: 1rem; */
+        margin: 3rem;
+      }
+      img{
+        border-radius: 0.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="main-container">
+    <img src="./images/image-product-mobile.jpg" alt="image-product-mobile">
+    <div class="typo-container">
+      <h4>Perfume</h4>
+      <h1 class="title">Gabrielle Essence Eau De Parfum</h1>
+      <p>A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.</p>
+      <h1 class="price">$149.99 <span>$169.99</span></h1>
+      <button>
+        <img src="./images/icon-cart.svg" alt="Cart Icon" style="vertical-align: middle; margin-right: 8px;">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
